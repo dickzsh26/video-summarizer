@@ -1,0 +1,6 @@
+# Pinned dependencies (tested with Python 3.11)
+yt-dlp==2026.7.4
+youtube-transcript-api==1.2.4
+openai==2.45.0
+python-dotenv==1.2.2
+requests==2.34.2

@@ -1,0 +1,19 @@
+# Secrets & credentials — never commit
+.env
+cookies.txt
+
+# Local summaries / caches / scratch
+output/
+scratch/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local workspace governance docs (kept local on purpose)
+AGENTS.md
+CLAUDE.md
+
+.DS_Store
